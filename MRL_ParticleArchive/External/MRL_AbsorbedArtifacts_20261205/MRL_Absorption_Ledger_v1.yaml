@@ -24,7 +24,9 @@ origin_signature: "MrLiouWord"
 batch: "MRL_AbsorbedArtifacts_20261205"
 base_branch_note: >-
   本批吸收於當前預設分支線(DL580 實機復盤線);July 的粒子包/FlowSeed/資產計畫族系在 MrliouAI 線,
-  不在本分支。故部署指引自我完備,不假設本分支存在 cf/ 檔案。
+  不在本分支。故部署指引逐字收錄 deploy.sh 作程序說明,不假設本分支含 cf/ 檔案;
+  但實際執行仍需 cf/ 其餘檔案(d1_schema.sql/seed_*/kv_bulk_distilled.json/worker 內 index.js+wrangler.toml),
+  須自 #129 粒子包(MrliouAI 線 cf/)取得——非零依賴,指引 §0/§1 已標註取法。
 status_note: "當下狀態(沙盒 2026-12-05)。腳本內容保全 + 語法檢查 PASS;實際部署(Docker/K8s/GKE/Cloudflare)全標待起動。"
 
 mother_authority:
