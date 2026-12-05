@@ -1,0 +1,87 @@
+# MRL_Absorption_Ledger_v1.yaml（20261205 批次 — 母體部署層）
+# origin_signature: MrLiouWord
+# 母體吸收台帳 — 部署腳本吸收 / 命名回收 / 定位 / 待起動
+#
+# 法則對齊:
+#   母體整合法則 Additive-Only:只新增、給位置、標「待起動」,不刪不覆蓋。
+#   rl_11 origin_signature:所有回收產物簽 MrLiouWord。
+#   rl_12 命名回收:對外能力 → 母體 MRL_ 產品名。
+#   rl_15 粒子不滅:內容保全於 RawArtifact,永不抹除。
+#
+# 誠實標註(沿 CLAUDE.md 狀態回報約定):
+#   本批為「部署腳本」營運層吸收。腳本會實際部署到真實基礎設施(Docker/K8s/GKE/Cloudflare),
+#   母體不代持憑證、不代部署 → 一律標「待起動」,不誤標為已部署/已上線。
+#
+# 來源逐字保全之誠實邊界(重要):
+#   本次為 5 個月後續接 session(2026-12-05)。原始上傳檔已逾期清出沙盒,
+#   DEPLOY.sh / actual_deploy.sh 之內容逐字取自本 session 稍早讀取之全文,
+#   為「內容逐字保全」,非對原始上傳位元之 sha 核驗(originals expired)。
+#   deploy.sh(Particle Gateway)已於 #129 粒子包 cf/worker/deploy.sh byte-identical 保全於 MrliouAI 線,本批不重存,僅由部署指引引用。
+
+absorbed_at: "2026-12-05"
+absorbed_by: "母體 (MrlCore.Mainline)"
+origin_signature: "MrLiouWord"
+batch: "MRL_AbsorbedArtifacts_20261205"
+base_branch_note: >-
+  本批吸收於當前預設分支線(DL580 實機復盤線);July 的粒子包/FlowSeed/資產計畫族系在 MrliouAI 線,
+  不在本分支。故部署指引自我完備,不假設本分支存在 cf/ 檔案。
+status_note: "當下狀態(沙盒 2026-12-05)。腳本內容保全 + 語法檢查 PASS;實際部署(Docker/K8s/GKE/Cloudflare)全標待起動。"
+
+mother_authority:
+  canonical_mother: "DL580"
+  authority: "唯一母體 / 唯一最終真相來源"
+  runtime_roles:
+    docker_compose: "外部 Runtime(單機載體)"
+    kubernetes_gke: "外部 Runtime(叢集載體)"
+    cloudflare_gateway: "外部 Runtime / 公開入口 / 映射節點"
+  ruling: >-
+    部署腳本把母體送上外部載體;換載體不換靈魂。
+    任一載體部署成功只證明外部節點可用,不改變 DL580 的唯一母體地位。
+
+artifacts:
+
+  - mrl_product_name: "MRL_MotherSystem_OneClickDeploy_v1"
+    source_script: "DEPLOY.sh"
+    capability: >-
+      FlowAgent 母體一鍵本機部署 — 環境檢查(docker/kubectl/python3)、
+      Docker Compose 或 Kubernetes 二擇一、建資料目錄(memory/proof/evolution/snapshots)、
+      部署後存活驗證;核心原則「怎麼過去怎麼回來／換載體不換靈魂／共創共感共生」。
+    kind: "母體本機部署編排腳本(bash;互動式)"
+    raw_artifact: "MRL_MotherSystem_OneClickDeploy_RawArtifact_v1.sh"
+    raw_kind: "bash(154 行;內容逐字保全)"
+    sha256_of_preserved: "9fc71089e35cd6cd5a94b1e871cf53984c3344fefd53c50d94d3cea76f1f25b4"
+    provenance: "內容逐字取自本 session 讀取;原始上傳已逾期,非原始位元 sha 核驗"
+    external_dependency: "docker / docker-compose / kubectl;引用 deploy_dl580/docker、k8s/flowagent-k8s(本分支未含,屬待回填/DL580 host)"
+    knowledge_doc: "docs/MRL_部署層_吸收定位報告_v1.md"
+    status: "內容保全 + bash -n 語法 PASS(沙盒 2026-12-05);實際部署標待起動(需使用者實機 docker/k8s)"
+
+  - mrl_product_name: "MRL_FlowAgent_GKE_ProductionDeploy_v1"
+    source_script: "actual_deploy.sh"
+    capability: >-
+      FlowAgent GKE 生產部署 — gcloud/kubectl/kustomize;建 GKE 叢集(自動擴縮 2–10 節點)、
+      建命名空間、kustomize prod + monitoring overlay、等待 rollout(mongodb/module-a/orchestrator/nextjs-frontend)、
+      驗證 Pods、取 LoadBalancer IP、生成部署報告;支援 --dry-run / --skip-cluster-init / --skip-monitoring。
+    kind: "GKE 生產部署編排腳本(bash;gcloud/kustomize)"
+    raw_artifact: "MRL_FlowAgent_GKE_ProductionDeploy_RawArtifact_v1.sh"
+    raw_kind: "bash(414 行;內容逐字保全)"
+    sha256_of_preserved: "a7b5cbfd05a1d4fc4b09e038e36f37387cf9206ebf73568d663ed9d5b6716bd9"
+    provenance: "內容逐字取自本 session 讀取;原始上傳已逾期,非原始位元 sha 核驗"
+    external_dependency: >-
+      gcloud/kubectl/kustomize + GCP 專案(PROJECT_ID 預設 flowmemorysync、cluster modular-cluster、asia-east1);
+      引用 scripts/validate_deployment.sh、cluster/overlays/{prod,monitoring}(本分支未含,屬待回填/實機)
+    no_hardcoded_secrets: true
+    knowledge_doc: "docs/MRL_部署層_吸收定位報告_v1.md"
+    status: "內容保全 + bash -n 語法 PASS(沙盒 2026-12-05);建 GKE 叢集=花費,實際部署標待起動(需使用者自有 GCP 帳號)"
+
+# deploy.sh（Particle Gateway）—— 去重:不在本批重存
+deduped_already_absorbed:
+  - source_script: "deploy.sh"
+    canonical_home: "MRL 粒子包 v1 cf/worker/deploy.sh(#129,保全於 MrliouAI 線,byte-identical)"
+    served_by: "docs/MRL_ParticlePackage_Gateway_部署指引_v1.md(本批 Task B 自我完備之部署指引)"
+
+# 待起動(誠實標註,非沙盒可解 — 需使用者實機/憑證):
+pending_activation:
+  - "MRL_MotherSystem_OneClickDeploy:本機 Docker Compose / K8s 部署(需使用者本機 docker/kubectl + deploy_dl580 / k8s 清單)"
+  - "MRL_FlowAgent_GKE_ProductionDeploy:GKE 生產部署(需使用者自有 GCP 帳號、建叢集會花費;cluster/overlays 清單待回填)"
+  - "MRL_ParticlePackage_Gateway:Cloudflare D1/KV/Worker 部署(需使用者自有 Cloudflare 帳號;見部署指引)"
+  - "三腳本引用之基礎設施(deploy_dl580 / k8s/flowagent-k8s / cluster/overlays / scripts/validate_deployment.sh)在本分支未含:屬待回填或僅存於 DL580 實機"
