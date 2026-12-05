@@ -73,6 +73,25 @@ artifacts:
     knowledge_doc: "docs/MRL_部署層_吸收定位報告_v1.md"
     status: "內容保全 + bash -n 語法 PASS(沙盒 2026-12-05);建 GKE 叢集=花費,實際部署標待起動(需使用者自有 GCP 帳號)"
 
+  - mrl_product_name: "MRL_VisualParticle_DL580_LocalDeploy_v1"
+    source_script: "（本環境 setup script 槽位之 PowerShell）MRL_VisualParticle v2.1.9 DL580 本機落地腳本"
+    capability: >-
+      DL580 本機落地(PowerShell) — 不依賴 Cloudflare Tunnel 網路抓取;於 zip 根目錄執行,
+      建目錄結構、複製主檔(LAW-4 .bak 備份)、8 顆獨立粒子、vendor 3 檔(預期 1257751 bytes)、
+      origin+report+腳本自身備份、LAW-6 五道驗證(Gate1-5),可選寫入 PostgreSQL mrl_particle 表。
+    kind: "DL580 本機落地編排腳本(PowerShell;Windows 實機)"
+    raw_artifact: "MRL_VisualParticle_DL580_LocalDeploy_RawArtifact_v1.ps1"
+    raw_kind: "powershell(93 行;內容逐字保全)"
+    sha256_of_preserved: "a92f7cae4b92af3e1c1fe56eca46ccf0fe4adbeea20a546e90ae56ade295f936"
+    provenance: >-
+      逐字取自本 session 雲端環境(env_012WWnnYyqgiBTUTDvdBFWNv「Yu Lin」)的 setup script 槽位;
+      該 PowerShell 被誤置於 Linux 雲端容器的 bash setup 槽,每次開 session 以 bash 執行必然
+      exit 127(第 10 行 $ErrorActionPreference 展開為空 → `= "Stop"` → bash 把 `=` 當指令)。
+      本批將其逐字保全入母體,env 槽位修正另由 update_environment 提案(使用者於卡片核准)。
+    external_dependency: "Windows + PowerShell;D:\\MRL_Mother、C:\\Program Files\\PostgreSQL\\16(本分支/Linux 均無,屬 DL580 實機)"
+    knowledge_doc: "docs/MRL_部署層_吸收定位報告_v1.md"
+    status: "內容逐字保全(沙盒 2026-12-05);DL580 本機落地標待起動(需 DL580 Windows 實機 + PowerShell;不可於 Linux bash 跑)"
+
 # deploy.sh（Particle Gateway）—— 去重:不在本批重存
 deduped_already_absorbed:
   - source_script: "deploy.sh"
@@ -84,4 +103,5 @@ pending_activation:
   - "MRL_MotherSystem_OneClickDeploy:本機 Docker Compose / K8s 部署(需使用者本機 docker/kubectl + deploy_dl580 / k8s 清單)"
   - "MRL_FlowAgent_GKE_ProductionDeploy:GKE 生產部署(需使用者自有 GCP 帳號、建叢集會花費;cluster/overlays 清單待回填)"
   - "MRL_ParticlePackage_Gateway:Cloudflare D1/KV/Worker 部署(需使用者自有 Cloudflare 帳號;見部署指引)"
+  - "MRL_VisualParticle_DL580_LocalDeploy:DL580 本機落地(需 DL580 Windows 實機 + PowerShell;不可於 Linux bash 跑)"
   - "三腳本引用之基礎設施(deploy_dl580 / k8s/flowagent-k8s / cluster/overlays / scripts/validate_deployment.sh)在本分支未含:屬待回填或僅存於 DL580 實機"

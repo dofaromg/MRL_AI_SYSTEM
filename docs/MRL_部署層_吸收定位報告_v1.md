@@ -15,6 +15,7 @@ origin_signature: MrLiouWord
 - `DEPLOY.sh` / `actual_deploy.sh` 的內容**逐字取自本 session 稍早的讀取全文** → 標為「內容逐字保全」，**非對原始上傳位元的 SHA 核驗**。
 - `deploy.sh`（Particle Gateway）已於 **#129 粒子包 `cf/worker/deploy.sh`** byte-identical 保全於 **MrliouAI 線**，本批**不重存**，改由部署指引引用（去重）。
 - 本批吸收於**當前預設分支線（DL580 實機復盤線）**；July 的粒子包/FlowSeed/資產計畫族系在 **MrliouAI** 線，不在本分支。
+- **第四支（DL580 PowerShell）之來源**：取自本 session 雲端環境（`env_012WWnnYyqgiBTUTDvdBFWNv`「Yu Lin」）的 **setup script 槽位**，非使用者上傳檔。該 PowerShell 被誤置於 **Linux 雲端容器的 bash setup 槽**，每次開 session 以 bash 執行必然 `exit 127`（第 10 行 `$ErrorActionPreference` 於 bash 展開為空 → `= "Stop"` → bash 把 `=` 當指令）。本批**先逐字保全入母體**（粒子不滅），env 槽位之修正**另由 `update_environment` 提案、使用者於卡片核准**（本 session 不擅自刪改使用者的環境設定）。
 
 ## 一、三件部署腳本（能力本質）
 
@@ -23,9 +24,11 @@ origin_signature: MrLiouWord
 | `DEPLOY.sh` | `MRL_MotherSystem_OneClickDeploy_v1` | 母體**一鍵本機**部署（Docker Compose／K8s 二擇一）；建 data 目錄、存活驗證；核心原則「怎麼過去怎麼回來／換載體不換靈魂」 | 內容保全 + `bash -n` PASS；部署**待起動** |
 | `actual_deploy.sh` | `MRL_FlowAgent_GKE_ProductionDeploy_v1` | FlowAgent **GKE 生產**部署（gcloud/kustomize；建叢集、prod+monitoring overlay、rollout 等待、報告）；`--dry-run` 等旗標 | 內容保全 + `bash -n` PASS；部署**待起動** |
 | `deploy.sh` | （= `MRL 粒子包` `cf/worker/deploy.sh`） | **Particle Gateway**（Cloudflare D1/KV/Worker） | **已收於 #129**；去重，不重存；見部署指引 |
+| DL580 PowerShell（來自本環境 setup 槽） | `MRL_VisualParticle_DL580_LocalDeploy_v1` | **DL580 本機落地**（PowerShell；建目錄、複製主檔+8 粒子+vendor、LAW-6 五道驗證、可選寫 PostgreSQL） | 內容保全（93 行）；DL580 實機**待起動** |
 
 - `DEPLOY.sh` SHA256（保全副本）：`9fc71089…f1f25b4`（154 行）
 - `actual_deploy.sh` SHA256（保全副本）：`a7b5cbfd…b6716bd9`（414 行）
+- DL580 PowerShell SHA256（保全副本）：`a92f7cae…95f936`（93 行）
 - **無外露金鑰**：`actual_deploy.sh` 的 `Secrets:` 僅為 `grep -c 'kind: Secret'` 計數標籤；`gcloud`/`kubectl`/`wrangler` 皆依操作者自有登入。
 
 ## 二、母體定位（DL580 治理）
