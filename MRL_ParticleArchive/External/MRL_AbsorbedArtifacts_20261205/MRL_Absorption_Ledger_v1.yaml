@@ -107,3 +107,20 @@ pending_activation:
   - "MRL_ParticlePackage_Gateway:Cloudflare D1/KV/Worker 部署(需使用者自有 Cloudflare 帳號;見部署指引)"
   - "MRL_VisualParticle_DL580_LocalDeploy:DL580 本機落地(需 DL580 Windows 實機 + PowerShell;不可於 Linux bash 跑)"
   - "三腳本引用之基礎設施(deploy_dl580 / k8s/flowagent-k8s / cluster/overlays / scripts/validate_deployment.sh)在本分支未含:屬待回填或僅存於 DL580 實機"
+
+# raw 腳本 review findings —— 待起動已知注意事項(additive 記錄,不就地改 raw;粒子不滅)
+#   來源:CodeRabbit 於 PR #161 對逐字保全 raw 腳本的觀察(2026-12-05)。
+#   原則:raw 腳本逐字保全不動;以下為實機啟動(待起動)前應由建構者於 companion / 實機流程處理之行為。
+review_findings_pending_activation:
+  review_source: "CodeRabbit @ PR #161 (2026-12-05);Codex code+security review 零 findings"
+  policy: "raw 腳本逐字保全不就地改;以下僅記錄,供實機啟動前參照或另建 companion"
+  MRL_VisualParticle_DL580_LocalDeploy_RawArtifact_v1.ps1:
+    - "L60-62 (Major):LAW-6 gate 以『目的地檔數=固定值(8/3/1257751)』判定;殘留舊檔時即使本次 bundle 不完整亦會過。實機應改為逐一比對本次 bundle 每檔在目的地同名同大小(保留舊檔以符 additive)。"
+    - "L39 (Major):宣告 LAW-4 ADDITIVE,但除主檔外 particle/vendor/origin/report/self-copy 皆 Copy-Item -Force 無備份覆蓋;差異檔會失去原內容。實機應比照主檔做 .bak_ 備份或停止。"
+    - "L83-84 (Minor):成功後印的 psql -f insert_particles.sql 指向腳本未產生、repo 亦無之檔;README 未內嵌該 SQL。實機應補該 SQL 或移除提示。"
+    - "L87 (Minor):LAW-6 gate 失敗只印訊息不回非零碼,最終目錄列出成功、腳本正常結束。實機 companion 應於 gate 失敗回非零。"
+  MRL_FlowAgent_GKE_ProductionDeploy_RawArtifact_v1.sh:
+    - "L120-122 (Major):--skip-cluster-init 時未選 project/取 credentials,後續 kubectl 用當前 context;報告仍載 PROJECT_ID/CLUSTER_NAME,可能部署到別的叢集。實機應先確認 active context 與 PROJECT_ID/CLUSTER_NAME 相符,或於報告記錄實際 context。"
+    - "L161-163 (Minor):--dry-run 於無叢集之新專案會對不存在叢集 get-credentials 失敗、set -e 中斷,預覽跑不完。實機 companion 於 dry-run 且叢集未建時應跳過取 credentials。"
+  MRL_MotherSystem_OneClickDeploy_RawArtifact_v1.sh:
+    - "L59 (Minor):輸入 3 或 Enter 時兩部署分支+兩驗證分支全跳過,仍印『部署完成!』成功退出。實機 companion 應於建目錄前拒絕非 1/2 之輸入。"

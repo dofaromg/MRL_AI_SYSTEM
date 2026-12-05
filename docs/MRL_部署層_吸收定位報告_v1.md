@@ -56,4 +56,21 @@ origin_signature: MrLiouWord
 - 來源索引：`08_sources/sources.manifest.yaml`（id: `mrl_deploy_layer_absorption_v1`）
 - 粒子包（Gateway 本體所在，MrliouAI 線）：`MRL 粒子包 v1 / MUSAR v1`（#129）
 
+## 六、raw 腳本 review findings（待起動已知注意事項）
+
+> 來源：**CodeRabbit** 於 PR #161（2026-12-05）對逐字保全 raw 腳本的觀察；**Codex**（code + security）零 findings。
+> 原則：**raw 腳本逐字保全、不就地改**（粒子不滅）。以下為**實機啟動（待起動）前**應由建構者於 companion／實機流程處理之行為，先 additive 記錄備查。詳見台帳 `review_findings_pending_activation`。
+
+| 檔案 | 位置 | 嚴重度 | 觀察（待起動前處理） |
+|---|---|---|---|
+| `MRL_VisualParticle_DL580_LocalDeploy_RawArtifact_v1.ps1` | L60-62 | Major | LAW-6 gate 以「目的地檔數＝固定值」判定；殘留舊檔時不完整也會過 → 改逐檔比對同名同大小 |
+| 同上 | L39 | Major | 宣告 LAW-4 ADDITIVE，但除主檔外 `Copy-Item -Force` 無備份覆蓋 → 比照主檔 `.bak_` 備份或停止 |
+| 同上 | L83-84 | Minor | 成功後印的 `psql insert_particles.sql` 指向不存在的檔 → 補檔或移除提示 |
+| 同上 | L87 | Minor | LAW-6 gate 失敗不回非零碼 → companion 應回非零 |
+| `MRL_FlowAgent_GKE_ProductionDeploy_RawArtifact_v1.sh` | L120-122 | Major | `--skip-cluster-init` 可能部署到與報告所載不同叢集 → 先核對 active context 或報告記錄實際 context |
+| 同上 | L161-163 | Minor | `--dry-run` 在無叢集新專案會中斷 → dry-run 且叢集未建時跳過 get-credentials |
+| `MRL_MotherSystem_OneClickDeploy_RawArtifact_v1.sh` | L59 | Minor | 輸入 `3`/Enter 全跳過仍印「部署完成」 → 建目錄前拒絕非 1/2 輸入 |
+
+- 文件類 findings（指引 self-contained 誇大、取既有資源 id、驗證 URL）已於 commit `2620e8c` 修正（母體自撰文件，非 raw 腳本）。
+
 origin_signature = `MrLiouWord`
