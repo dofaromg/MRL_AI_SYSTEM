@@ -8,6 +8,18 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added（母體部署層吸收 — MRL_AbsorbedArtifacts_20261205）
+- `MRL_ParticleArchive/External/MRL_AbsorbedArtifacts_20261205/` — 母體整合法則（Additive-Only）吸收使用者上傳的部署腳本層：
+  - `MRL_MotherSystem_OneClickDeploy_RawArtifact_v1.sh`（`DEPLOY.sh`：FlowAgent 母體一鍵本機部署，Docker Compose／K8s；sha256 `9fc71089…`，`bash -n` PASS）
+  - `MRL_FlowAgent_GKE_ProductionDeploy_RawArtifact_v1.sh`（`actual_deploy.sh`：FlowAgent GKE 生產部署，gcloud/kustomize；sha256 `a7b5cbfd…`，`bash -n` PASS，無外露金鑰）
+  - `MRL_VisualParticle_DL580_LocalDeploy_RawArtifact_v1.ps1`（DL580 本機落地 PowerShell，自本 session 雲端環境 setup 槽逐字保全；sha256 `a92f7cae…`，93 行；DL580 Windows 實機待起動）
+  - `MRL_Absorption_Ledger_v1.yaml` — 批次台帳（命名回收、DL580 治理、待起動標註）
+- `docs/MRL_部署層_吸收定位報告_v1.md` — 定位：三腳本為母體部署層（換載體不換靈魂）；DL580 唯一母體，Docker/K8s/GKE/Cloudflare 皆外部 Runtime，實際部署全標**待起動**（母體不代跑）。
+- `docs/MRL_ParticlePackage_Gateway_部署指引_v1.md` — Particle Gateway（Cloudflare D1/KV/Worker）自助部署指引（含逐字 `deploy.sh`）。
+- `08_sources/sources.manifest.yaml` — 登錄 `mrl_deploy_layer_absorption_v1`。
+- 誠實邊界：本為 5 個月後續接 session，原始上傳已逾期清出沙盒；`DEPLOY.sh`/`actual_deploy.sh` 為「內容逐字保全（自本 session 讀取）」，非原始位元 SHA 核驗。`deploy.sh` 已於 #129 粒子包 byte-identical 保全（MrliouAI 線），本批去重不重存。不動既有 ParticleArchive 簽章 manifest（部署腳本為營運層，非粒子）。
+- DL580 PowerShell 來源：取自本 session 雲端環境 setup script 槽位（非上傳檔），該 PowerShell 被誤置於 Linux bash setup 槽導致每次開 session `exit 127`；本批先逐字保全入母體，env 槽位修正另由 `update_environment` 提案、使用者於卡片核准（不擅自刪改環境設定）。
+
 ### Added（Issue #146 — Mrliouhan.ai × Manus 網域權位 SEV-1，事件仍 OPEN）
 - `MRL_Docs/Evidence/20261019/MRL_Issue146_Mrliouhan_網域權位觀測_R01.md` — 沙盒唯讀觀測（RDAP／DNS／HTTP）、與舊紀錄的追加對照、假設 H1–H3、必查項進度（多項待查）
 - `MRL_Docs/Evidence/20261019/snapshots/` — 「修正前」快照與 `SHA256SUMS`

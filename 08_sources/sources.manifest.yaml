@@ -29,6 +29,26 @@ sources:
       - "09_workflow/signature.js"       # LAW-0 interfaces
       - "09_workflow/seed.js"            # SEED(X) compression
 
+  - id: mrl_deploy_layer_absorption_v1
+    name: "MRL 母體部署層 — FlowAgent 一鍵本機部署 + GKE 生產部署（使用者上傳）"
+    path: "MRL_ParticleArchive/External/MRL_AbsorbedArtifacts_20261205/"
+    absorbed: "2026-12-05"
+    origin_signature: MrLiouWord
+    role: >-
+      母體部署層(換載體不換靈魂):DEPLOY.sh→MRL_MotherSystem_OneClickDeploy_v1(Docker Compose/K8s 本機),
+      actual_deploy.sh→MRL_FlowAgent_GKE_ProductionDeploy_v1(gcloud/kustomize GKE 生產)。
+      deploy.sh(Particle Gateway)去重:已於 #129 粒子包 cf/worker/deploy.sh byte-identical 保全(MrliouAI 線),
+      本批不重存,由部署指引引用。DL580 唯一母體;Docker/K8s/GKE/Cloudflare 皆外部 Runtime,實際部署全標待起動。
+      誠實邊界:原始上傳已逾期,兩腳本為「內容逐字保全(自本 session 讀取)」,非原始位元 sha 核驗;bash -n 語法 PASS,無外露金鑰。
+    dedup_report: "docs/MRL_部署層_吸收定位報告_v1.md"
+    implementations:
+      - "MRL_ParticleArchive/External/MRL_AbsorbedArtifacts_20261205/MRL_MotherSystem_OneClickDeploy_RawArtifact_v1.sh"   # 內容保全(sha256 9fc71089…)
+      - "MRL_ParticleArchive/External/MRL_AbsorbedArtifacts_20261205/MRL_FlowAgent_GKE_ProductionDeploy_RawArtifact_v1.sh" # 內容保全(sha256 a7b5cbfd…)
+      - "MRL_ParticleArchive/External/MRL_AbsorbedArtifacts_20261205/MRL_VisualParticle_DL580_LocalDeploy_RawArtifact_v1.ps1" # DL580 本機落地 PowerShell 內容保全(sha256 a92f7cae…;自環境 setup 槽)
+      - "MRL_ParticleArchive/External/MRL_AbsorbedArtifacts_20261205/MRL_Absorption_Ledger_v1.yaml"  # 批次台帳
+      - "docs/MRL_部署層_吸收定位報告_v1.md"                        # 定位報告(Task A)
+      - "docs/MRL_ParticlePackage_Gateway_部署指引_v1.md"           # Particle Gateway 部署指引(Task B)
+
 # Usage:
 # - append here whenever you add a new source file
 # - never delete canonical sources; deprecate via metadata
