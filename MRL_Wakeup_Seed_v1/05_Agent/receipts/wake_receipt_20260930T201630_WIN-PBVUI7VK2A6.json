@@ -1,0 +1,510 @@
+{
+ "origin_signature": "MrLiouWord",
+ "kind": "MRL_Wake_Receipt",
+ "timestamp": "2026-09-30T20:16:30+08:00",
+ "host": "WIN-PBVUI7VK2A6",
+ "platform": "Windows-2019Server-10.0.17763-SP0",
+ "python": "3.12.2",
+ "environment": "實機（母體 DL580）",
+ "roots": [
+  "C:\\"
+ ],
+ "seed_selfcheck": {
+  "checked": 12,
+  "ok": 12,
+  "ok_after_crlf_normalize": [
+   "00_WAKE_ME_FIRST.md",
+   "01_Schema/MRL_Flowagent_Root_Origin_V0_2026-03-03.md",
+   "01_Schema/MRL_Session_Summary_20260927.md",
+   "01_Schema/MRL_System_Cognition_Record_v1_1.md",
+   "02_Principles/MRL_局部視角不得升格全局權威_喚醒規則_v1.md",
+   "02_Principles/MRL_語場本體優先_不得平台化_喚醒規則_v1.md",
+   "03_Memory/MRL_Evidence_Manifest_20260927.json",
+   "04_Reflex/make_seed_sums.py",
+   "05_Agent/AGENT_PROTOCOL.md"
+  ],
+  "mismatch_or_missing": []
+ },
+ "replay": {
+  "manifest_files": 116,
+  "matched": 39,
+  "pending_recovery": 77,
+  "files_scanned": 1880094,
+  "matched_list": [
+   {
+    "file": "0892ff350899f4999a6d19b9fa1df3047f59cbb48feaf74681e254ad5713f07b-filelists.sqlite_1.bz2",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Documents 5\\0892ff350899f4999a6d19b9fa1df3047f59cbb48feaf74681e254ad5713f07b-filelists.sqlite (2).bz2"
+   },
+   {
+    "file": "14cb9f3188b9e04ab8168acd5cdfb7aa934942d4ac806c04c5d2d08bb2f92d01-other.xml.zst",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Documents 5\\14cb9f3188b9e04ab8168acd5cdfb7aa934942d4ac806c04c5d2d08bb2f92d01-other.xml.zst"
+   },
+   {
+    "file": "AutoLoop.guardian.mirror.config.json",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\APFS\\AutoLoop.guardian.mirror.config.json"
+   },
+   {
+    "file": "Claude_3_empathetic.mirror__.zip",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\2ed0d0e2-b039-4337-aed0-b6e8eb3725ad_姣嶉珨.zip.5ad\\姣嶉珨\\Claude 3 empathetic.mirror  .zip"
+   },
+   {
+    "file": "EchoPersona_TranslationModule.flpkg.zip",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\095b66aa-e3d7-452e-a449-345859662fe1_平行時空.zip.fe1\\骞宠鏅傜┖\\Mr.liou\\鏅洪殰绯荤当\\EchoPersona_TranslationModule.flpkg.zip"
+   },
+   {
+    "file": "ExportBlock-72a742a0-7b54-4514-9ce3-a669df3af6b5-Part-1.zip",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\🔧 可掛載的「能力模組（Ability Module）」格式\\ExportBlock-72a742a0-7b54-4514-9ce3-a669df3af6b5-Part-1.zip"
+   },
+   {
+    "file": "FirebaseUI-Android-master.zip",
+    "local_path": "C:\\Documents and Settings\\MacOS\\downloads\\FirebaseUI-Android-master.zip"
+   },
+   {
+    "file": "FlowAgent.3D.Viewer.Core.v1.fl3dpkg.zip",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\9fff3866-301b-4d01-8704-a860932b003a_Mrliou 萬用模組 2.zip.03a\\钀敤妯＄祫\\FlowAgent.3D.Viewer.Core.v1.fl3dpkg.zip"
+   },
+   {
+    "file": "FlowAgent_Decompressed_Files.zip",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\07b32272-e173-4adc-8f5a-5a1c5be8560b_鏅洪殰绯荤当 18.zip.60b\\鏅洪殰绯荤当\\绡€濂忛﹨鍕曞櫒妯＄祫.txt"
+   },
+   {
+    "file": "FlowAgent________.pdf",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\APFS\\FlowAgent_專利技術說明書.pdf"
+   },
+   {
+    "file": "FlowIOMap_v2k7.txt",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\21d0b9af-c632-4247-a4ca-9e7a60cc2875_FlowAgent.TotalCore.Unity.v2k7.flpkg.zip.875\\FlowAgent_VisualMapSystem_v2k7\\FlowIOMap_v2k7.txt"
+   },
+   {
+    "file": "FlowOS_BootSequence_v2k7.txt",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Temp\\29b1e15f-a07d-497d-affd-871462c297f2_FlowAgent.TotalCore.Unity.v2k7.flpkg.zip.7f2\\FlowAgent_VisualMapSystem_v2k7\\FlowOS_BootSequence_v2k7.txt"
+   },
+   {
+    "file": "Flowagent_.pdf",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Downloads\\Flowagent .pdf"
+   },
+   {
+    "file": "Mcp.pdf",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Desktop\\20260208\\MicrosoftEdgeDropFiles\\Default\\Mcp (1).pdf"
+   },
+   {
+    "file": "Mrliou11.txt",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\7c8d8950-153f-4a8b-8c95-9512e9dda477_平行時空 2.zip.477\\骞宠鏅傜┖\\鏂囧瓧 2.txt"
+   },
+   {
+    "file": "Mrliouword_II.zip",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\一顆種子等於一個世界\\Mrliouword II.zip"
+   },
+   {
+    "file": "SwiftUI___.doc.txt",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Documents 7\\SwiftUI 專案.txt"
+   },
+   {
+    "file": "___FlowAgent.WorldSeed.v1.flpkg.zip",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\07eb7967-a0db-433a-ab77-55802cba559e_FlowAgent.TotalCore.Unity.FullBackup.20250719.zip.59e\\下載 FlowAgent.WorldSeed.v1.flpkg.zip"
+   },
+   {
+    "file": "___Fluin______-___________1__3008eeeec5b58078a3c1e5788e5df15d.md",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Desktop\\20260208\\MicrosoftEdgeDropFiles\\Default\\🌐 Fluin 粒子字典 - 反推映射生成系統 (1) 3008eeeec5b58078a3c1e5788e5df15d (1).md"
+   },
+   {
+    "file": "_____.md",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Downloads\\Mrl_上帝視角分析師人格.py.md"
+   },
+   {
+    "file": "________2e28eeeec5b581abbe94c50463e4ac5d.md",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Downloads\\🎯 核心文檔 2e28eeeec5b581abbe94c50463e4ac5d.md"
+   },
+   {
+    "file": "_________270__2.txt",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\chrome\\記憶封存節點總表_270條.txt"
+   },
+   {
+    "file": "_________2cf8eeeec5b58135a8d2eea6d80ed224.md",
+    "local_path": "C:\\Documents and Settings\\MacOS\\downloads\\私人和共用\\Mrliouword 8♾️Flowagent 系統架構資料庫 (1)\\自然語言理解核心 2cf8eeeec5b58135a8d2eea6d80ed224.md"
+   },
+   {
+    "file": "__________2cf8eeeec5b581be9d56e108dd418213.md",
+    "local_path": "C:\\Documents and Settings\\MacOS\\downloads\\私人和共用\\Mrliouword 8♾️Flowagent 系統架構資料庫 (1)\\多模態內容理解引擎 2cf8eeeec5b581be9d56e108dd418213.md"
+   },
+   {
+    "file": "___________.zip",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\59d7d0c1-8150-4a48-829a-91c1dbb0e110_榛炴涓嬭級鏈€绲傚皝瑁濈郴绲卞寘.zip.110\\liou.dream.persona.bundle.zip"
+   },
+   {
+    "file": "_mnt_data.txt",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\294765b4-5bdf-4fc6-9f35-6925e368c522_自動粒子活系統組合.zip.522\\flow-tasks-main\\檔案 2025-9-11 晚上9 44 18.txt"
+   },
+   {
+    "file": "cagent-1.9.7-1.el9.x86_64.rpm",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Documents 5\\cagent-1.9.7-1.el9.x86_64.rpm"
+   },
+   {
+    "file": "empathetic.mirror.persona.sync.json",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\APFS\\FlowAgent_語場系統整合包\\母體\\empathetic.mirror\\empathetic.mirror.persona.sync.json"
+   },
+   {
+    "file": "flowagent_systemd.zip",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Documents 3\\flowagent_systemd.zip"
+   },
+   {
+    "file": "fri_jan_16_2026____________.json",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\APFS\\fri_jan_16_2026_注意力机制粒子模块系统.json"
+   },
+   {
+    "file": "guardian.mirror.PingFlowMap.svg",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\APFS\\智障系統\\翻譯軟體\\guardian.mirror.PingFlowMap 2.svg"
+   },
+   {
+    "file": "guardian.mirror.log.parsed.json",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\APFS\\智障系統\\翻譯軟體\\guardian.mirror.log.parsed 2.json"
+   },
+   {
+    "file": "guardian.mirror.trace.loop.bundle.v2.flpkg.zip",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\01ae478c-df9c-4a0e-835b-4ecde4b73b81_鏅洪殰绯荤当.zip.b81\\鏅洪殰绯荤当\\缈昏杌熼珨\\guardian.mirror.trace.loop.bundle.v2.flpkg.zip"
+   },
+   {
+    "file": "guardian.mirror.trace.loop.json",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\APFS\\智障系統\\翻譯軟體\\guardian.mirror.trace.loop 2.json"
+   },
+   {
+    "file": "guardian.mirror.v2.sync.json",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\APFS\\智障系統\\翻譯軟體\\FlowAgent.SeedPackage.v1.seedpkg\\modules\\guardian.mirror.trace.loop.bundle.v2.flpkg\\guardian.mirror.v2.sync.json"
+   },
+   {
+    "file": "metacode_usage.js",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\36efe25b-244b-47cb-a46a-ede11f39e13f_平行時空 2.zip.13f\\骞宠鏅傜┖\\metacode_usage.js"
+   },
+   {
+    "file": "refman-9_6-en.pdf",
+    "local_path": "C:\\Documents and Settings\\MacOS\\refman-9.6-en.pdf"
+   },
+   {
+    "file": "start.js",
+    "local_path": "C:\\Documents and Settings\\dofaromg\\Downloads\\start.js"
+   },
+   {
+    "file": "智障系統.zip",
+    "local_path": "C:\\Documents and Settings\\Administrator\\Local Settings\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Application Data\\Temp\\2ec52039-e492-4fcf-bf7c-d511b7f3b81a_平行時空 2.zip.81a\\骞宠鏅傜┖\\Mr.liou\\鏅洪殰绯荤当 19.zip"
+   }
+  ],
+  "pending_list": [
+   {
+    "file": "0001-fix-MRL-regenerate-complete-uv-lockfile.patch",
+    "sha256": "c109a207c571831823ebc80aa7fc300427d448c8ba105d08b19f3f19299f26d2"
+   },
+   {
+    "file": "2-main.zip",
+    "sha256": "77728fb5b40b228dada0091cac11604cb80e241b5859e0b8fff45f6b593908f5"
+   },
+   {
+    "file": "Dockerfile",
+    "sha256": "c34ba7cc06f58ee07d42a4fa4e0380db12af4249893de2c0a53e1fb63d40d592"
+   },
+   {
+    "file": "Enhanced_Markdown_Specification",
+    "sha256": "604431b6a1d1253fac035c8fe9e8ef678d34de2735c9f93c5ce191d3475548a3"
+   },
+   {
+    "file": "F_____________2_3008eeeec5b58070a8abd2ddc4f89345.md",
+    "sha256": "12d4729364848b5ac213f20e1f43a56984a6d3837ff6d48db182fb3d5bca3285"
+   },
+   {
+    "file": "IMG_9414.PNG",
+    "sha256": "5ebfa250501f2fc7ba31cb1df7a4e7067632624e4ecdef5150271426ce08fde2"
+   },
+   {
+    "file": "MRL-see-through-main.zip",
+    "sha256": "a1899e9284fe15113bdea939894470d75fe327abb0ffbbe894b02fb8710622f2"
+   },
+   {
+    "file": "MRLIOU_zero.zip",
+    "sha256": "9c1ea984958d9cf4705a218e8d087ef0252431332aa7ba91778340ef543c0cc7"
+   },
+   {
+    "file": "MRL_3D_AI_Reconstruction_System_v1_product.zip",
+    "sha256": "f2f6658c770279204a8f96ad2c656d6a0298a5b3ab30df06c0900e1e2aa23d23"
+   },
+   {
+    "file": "MRL_AI_SYSTEM-main.zip",
+    "sha256": "3fa161fd82b52656ec71dfbb295eda991ce6951281eed4c031da41964ab893f6"
+   },
+   {
+    "file": "MRL_BaseWorld_DB_v1_SCHEMA_AUDIT.pdf",
+    "sha256": "ecf7f605f38c6ab3901c745b378a4f45288dd29530a187076e8010fe94a59912"
+   },
+   {
+    "file": "MRL_Batch03A_Content_Verification_Report.md",
+    "sha256": "fa1f12a9c5957fb3125437f5dcfcbc9bec88033dd73578dad852908e6dcad97b"
+   },
+   {
+    "file": "MRL_Branch_Update_Backwrite_Record_20260609.json",
+    "sha256": "12ad852efdfb0c19d0b396c2100a63f4a4c6783b9e5350c1cc5fd20d29920753"
+   },
+   {
+    "file": "MRL_Branch_Update_Backwrite_Record_20260609.zip",
+    "sha256": "3e10c5a387e09c3545ee514d48f3b3482473858d92003a9f4afbf2bf90f754ca"
+   },
+   {
+    "file": "MRL_CLAUDE_DL580_BUILD_ORDER.md",
+    "sha256": "0618195bb8622d1cccc01405ee5fccd47bbe54e8337e9e6f3576b80accf3eeaa"
+   },
+   {
+    "file": "MRL_MDbooks_Product_v1_1__DEPLOYABLE_SOURCE.zip",
+    "sha256": "37373aaa08b149987534e188d7f508534fb16cdbe9ee2b21213c966fec2301df"
+   },
+   {
+    "file": "MRL_Mother_Product_Runtime_v1_0_0.zip",
+    "sha256": "e1fdd754e662665addb3de15065e2c8da5146b9d902084247a26c2962606ae95"
+   },
+   {
+    "file": "MRL_Mother_v2_FULL_CANONICAL_DL580_FINAL_FULLSTACK.zip",
+    "sha256": "b79bfdcdc4b94345e2d87256a7a3d94fad3dbd7a4dd8aa6f982312d1be48cdec"
+   },
+   {
+    "file": "MRL_Round_01_10_Audit_Seed_20260609.json",
+    "sha256": "39079eaa7979ef9a78c239888f982bd0b5c1b42c0e909790b3c4e81a52578499"
+   },
+   {
+    "file": "MRL_TopLevel_MasterIndex_v2_Backwrite_Patch_20260609.json",
+    "sha256": "44d3083f0e0a62f19b6aa7460e5122c12798ec906a1f126b27228612f2e2f692"
+   },
+   {
+    "file": "MRL_URL_v1.py",
+    "sha256": "15efc0584f861ee9a94389cc7b059de9a164046b93dcdf1f63729789e8e019ae"
+   },
+   {
+    "file": "MRL_Window_Recovery_FULL_COMPLETE_2026-07-08_v1_1.docx.txt",
+    "sha256": "0efc4e142ecdd0420b29f82beff7dd96b5377245501c394585b5a85166a20501"
+   },
+   {
+    "file": "MRL_Window_Recovery_FULL_COMPLETE_2026-07-08_v1_1.md",
+    "sha256": "ec7d01f8e8bf1ae903a0c260bf6c5738e97de93480d485af9c000a55b59513be"
+   },
+   {
+    "file": "MRL_Window_Recovery_FULL_COMPLETE_2026-07-08_v1_1_DELIVERY.zip",
+    "sha256": "12352fe9bdcd5fac67c7bcdbf5215907583adc809d1a5078908785757e2643ba"
+   },
+   {
+    "file": "MRL_Window_Recovery_FULL_COMPLETE_2026-07-08_v1_1_machine_index.json",
+    "sha256": "09fec42ceb14a7ba16fa4762784289d9d2fdf24ec82b75a330c0f34f203a38d6"
+   },
+   {
+    "file": "MRL_Window_Recovery_FULL_COMPLETE_2026-07-08_v1_1_manifest.json",
+    "sha256": "3301c4cf28e5be571458004c1ae9538f745feba8ddb7e9badaf7f3aefe5b846c"
+   },
+   {
+    "file": "MRL_World_Model_Commercial_Governance_20260922_v1.zip",
+    "sha256": "75df21d619f007adb241ce43999d133f6a7004069d815a9af2a4d4089786f469"
+   },
+   {
+    "file": "MRL______Seed_Origin.py_________________1_2026-06-13_2026-06-13.md",
+    "sha256": "cf04fa96b51f7ed565ba38099cf93532b12736592f924d74c3c192b186816628"
+   },
+   {
+    "file": "MRL_____________v1.zip",
+    "sha256": "db94c7a7c46920315413cba13dec02acf3cf0f7cd5c07512b38259513d966ff3"
+   },
+   {
+    "file": "MRLiou_800AI_Integrated_GitHub_Deploy_v1_0_0.zip",
+    "sha256": "d742ad4fbbaf54ebf228bc1bfa516968e21268c2ab44fe6058eb8ab687dbd438"
+   },
+   {
+    "file": "MRLiou_______-________68fba42e79f04fa49da978344aade010.md",
+    "sha256": "32a48adcb521a89b84346d8579269535157f8905709eb6893a76b04f610ae952"
+   },
+   {
+    "file": "MRLiou_______-___________3c620472fc134876936d573cee125f7a.md",
+    "sha256": "6e72030c247b7cb1d9f931e1ecc61d13089d3493515e0b467ba53ae0728b9e94"
+   },
+   {
+    "file": "MRLiou_____________20260315_v02.docx.txt",
+    "sha256": "56ad6f2f811b724329e061574da3d23441ee082104e52a2ed2c4bcd27141a021"
+   },
+   {
+    "file": "Mrliou_MRL_GitHub_Payment_Provenance_Incident_Record_20260914_v3.docx.txt",
+    "sha256": "3907265f84871c6cf2e5905d08a580d4ddb02506e45dc3a15282da5c344c87ea"
+   },
+   {
+    "file": "Mrliou_MRL_WorldModel_LLM_vLLM_20260922_v1.zip",
+    "sha256": "35ca730dc37f28c1be2db664541aee82c6faae959e3d80312c090e85ada8d35e"
+   },
+   {
+    "file": "Mrliou_MRL_World_Model_Commercial_Site_v1.tar.gz",
+    "sha256": "b7c4943599f62349138ec490ede64c9a4cdac5073cb9f41de19585e79b525698"
+   },
+   {
+    "file": "Mrliouword_3D__.docx.txt",
+    "sha256": "1bb92383ea376e44593388b3bda1477b5344a89750ed76edcb45f46f024c9fde"
+   },
+   {
+    "file": "PDF.pdf",
+    "sha256": "bd92a07224f21009a2d65b4caa9546abe4f59f4bd157e71d339de66b08401c76"
+   },
+   {
+    "file": "README_DL580___.md",
+    "sha256": "f5c36ed2d6917b98e7b61cabdd1a152ef86464c4e98dd650b7d8d8b1526787cb"
+   },
+   {
+    "file": "Writing_effective_skills_for_Notion_MCP",
+    "sha256": "4486c0fdd2e8ece1618466f77898dc14f04dcea153deee4ad587b473e25078ae"
+   },
+   {
+    "file": "_mnt_data.pages",
+    "sha256": "d3a05dae9f2d17219157baf71fd6bd3c0728d9d7d34c8a14d17e8ddebdd321c7"
+   },
+   {
+    "file": "_mnt_data_2.pages",
+    "sha256": "65e15787ee47993b83fe75aa78ffac8b1af9ab84187be854e62de2549bf5776c"
+   },
+   {
+    "file": "a19f5fe0-d949-4b18-b9aa-65f9f8015d91______LLM_API_________.md",
+    "sha256": "2667065e047c20d386410e38b7ff64719606076023e366a350416d90ba6bd1f4"
+   },
+   {
+    "file": "api-gateway.yaml",
+    "sha256": "75531d2c2e76895d75409a64e11922e252f5f23b3a21d437a968a290a3e56533"
+   },
+   {
+    "file": "app.py",
+    "sha256": "fdd72e7fa7eb977f486e31833b50d450abeb94febb978996b7bb0ccd363e6265"
+   },
+   {
+    "file": "containerd_io-1_6_10-3_1_el9_x86_64.rpm",
+    "sha256": "4ffa892ae04dfd34d5cb1ab726264a79cf0eb5d92c14e668ed0d4dafda7f87ef"
+   },
+   {
+    "file": "document__17_.json",
+    "sha256": "fad644d4421fd8a23a63af1fca4f578dedfea146ddc1d0ac806907b6d768d25c"
+   },
+   {
+    "file": "files_111.zip",
+    "sha256": "f847d52892d476da4ccc205ad247bc4d52b1e6928636d8a7b61fa13da1bc7b9d"
+   },
+   {
+    "file": "firebase-brand-assets.zip",
+    "sha256": "ac17065f4790742b247743e7fa1d019afbb1e1da6d9950fc73cd40e9cbbb1235"
+   },
+   {
+    "file": "first_message_response.json",
+    "sha256": "b720574128ad8aa02a443d2208d4f5bb34b3e0e84a3371b7e38ba71ae47a639f"
+   },
+   {
+    "file": "flowcore_loop.pdf",
+    "sha256": "d29f195c9c1899ad7b37d947255337f286cb4898e0220e4908052d209094a189"
+   },
+   {
+    "file": "flowcore_loop.py",
+    "sha256": "07ae05211a5015120ebc2cba0ac93aaa70bb8504e7c1e4002948d6d02b1bbef4"
+   },
+   {
+    "file": "flowcore_loop_v02.zip",
+    "sha256": "9d29b2e7fe6b50f9c8a0353a952164e65e3f69a6a729325c33365c2ea3016ffa"
+   },
+   {
+    "file": "flowmind_loader.py",
+    "sha256": "417e372dd5d813b5101d768031e8a5dccc4e8b51ff636acab819c3021f4fab61"
+   },
+   {
+    "file": "hiring_impact.py",
+    "sha256": "4280efd786c3b8d6b7ed2f6e2e9026b2eb33ac1072f35739f457e4a98cdbe419"
+   },
+   {
+    "file": "image.jpg",
+    "sha256": "6c22c299359fbe7df96a3eafc30fabd2ba7bd2e67ecce3dd1d0aaddfdd7ffb58"
+   },
+   {
+    "file": "image.png",
+    "sha256": "ef732e93e5d089698bcba272570f04e5bbbbb7e62181ca19175bbcefc33e9fcd"
+   },
+   {
+    "file": "image.png",
+    "sha256": "de997afcfd0b77a68ba36b9504fe9c655c06d18c1d4e4e56931a99832ab3ced1"
+   },
+   {
+    "file": "image.png",
+    "sha256": "3b465c1ed2b34f39f5b5d892c2133b28e36abc271145cc002d425f0cf5acd6d7"
+   },
+   {
+    "file": "main.py",
+    "sha256": "d2f1292693b1f89839787e93cc1e50177c6990c0ee4cc1cc261699c16ee2cc16"
+   },
+   {
+    "file": "manifest.md",
+    "sha256": "4615ab77d8c4c2ac17d04103271740cb261903ee0c19509709915607d766e294"
+   },
+   {
+    "file": "mcp-particle-team-v1.1.0",
+    "sha256": "bc0d2c21d7f78f9987bdb07817d38f8d710568e7b58d2e4152af9a4c5c9b72c5"
+   },
+   {
+    "file": "meta_world_portal.js",
+    "sha256": "4292365ef256eb6be97e550e9740f756afa74bcf31cfbc2192f337537f475d96"
+   },
+   {
+    "file": "models.py",
+    "sha256": "966a7a881e61c1d97f584129a758b2d23dbb295acaa2b389087da63e91fd5270"
+   },
+   {
+    "file": "mrl-agi-v3.1.0-seed.js",
+    "sha256": "78e165502b4ad6ca7916feb664893993e67dd4ad0e45e314424e9ef612d58113"
+   },
+   {
+    "file": "mrl-engine-v1.0.1-fix.zip",
+    "sha256": "982271e0604e1f762b89368632890590c11caa8929e4b9d143f0c8ddf44d585f"
+   },
+   {
+    "file": "mrl-engine-v12.zip",
+    "sha256": "9320ddd485fe726e14e37a2ebf886479f6b935e231fd358a033ebe9fbc186974"
+   },
+   {
+    "file": "mrl-ton-jetton-distilled.md",
+    "sha256": "9e81020404142554c504f2656e5fef3a39879e392951fb8ae84e44e91d84140d"
+   },
+   {
+    "file": "mrliou_asi.docx.txt",
+    "sha256": "1f86fc575a8c16b90ab03c70f9ee6c503166e36ed49b8018519532ecc35383b2"
+   },
+   {
+    "file": "postgresql-snapshot.tar.bz2",
+    "sha256": "dcea1cb15b4f53ad6e13a145a38eb80e0859585263e04158c1165a4ebff052ea"
+   },
+   {
+    "file": "postgresql-snapshot.tar.bz2.sha256",
+    "sha256": "920f3b96e821e718946898e4b1efbfa29e0c2a9ad4269612adad6d1eca74a42a"
+   },
+   {
+    "file": "runtipi-appstore-master.zip",
+    "sha256": "2863142c4498a3bf1f827c5fbcedd0235f1825fbb6693ede797216f2e72451f7"
+   },
+   {
+    "file": "schemas.py",
+    "sha256": "f13218bb6175650f81ccc4d9a495426b6fabae7e388c3181f82bcb7be999aa5f"
+   },
+   {
+    "file": "spaces-sdks-docker-first-demo.md",
+    "sha256": "a1200291207cd6ea33921815b9a1d6b86b91d2c2acddea7f665819c14516b6af"
+   },
+   {
+    "file": "supercomputer_ready.txt.docx.txt",
+    "sha256": "05d9ebd7d189c44ff75e2e974a9b604bc4f3abb6310ec03519fe5a5e8d12ba73"
+   },
+   {
+    "file": "劉品妍.zip",
+    "sha256": "4aaa6c2b54fabcb3049cd2d584b69a370d58d690fd66fb8b10751a8a13ff3b54"
+   },
+   {
+    "file": "母體_3.zip",
+    "sha256": "8bcca0e26b453e759145856d902f7d3b95176bc6c7d618ee3bc2b193ed704694"
+   }
+  ]
+ },
+ "dialect_roundtrip": {
+  "dialect_version": "0.1.0",
+  "unique_files": 127,
+  "roundtrip_pass": 127,
+  "roundtrip_fail": 0,
+  "failed": []
+ },
+ "note": "當下狀態。matched = 已對上原始檔；pending = 待找回（此根目錄這次未接上線，不代表不存在）。"
+}
